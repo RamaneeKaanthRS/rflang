@@ -1,0 +1,5 @@
+mkd spyware
+move spyware
+format -a
+md
+echo %request%

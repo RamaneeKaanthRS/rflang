@@ -1,0 +1,10 @@
+Copyright and Misuse Warning
+© 2025 Radiant Fruit. All rights reserved.
+
+This software, RFLang, including all associated source code, documentation, and intellectual property, is protected under copyright law and international treaties.
+
+Unauthorized use, copying, distribution, modification, or reverse engineering of this software without explicit written permission from Radiant Fruit is strictly prohibited and may result in civil and/or criminal penalties under applicable laws.
+
+Any misuse, infringement, or violation of the terms associated with this software will be rigorously pursued to the fullest extent permitted by law.
+
+By using this software, you acknowledge and agree to abide by these terms and understand that failure to comply may lead to legal action.
