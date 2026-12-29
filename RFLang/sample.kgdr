@@ -1,6 +1,0 @@
-mkd dhanush
-move dhanush
-mkd dhanush.txt
-load textedit
-textedit read
-display temp
